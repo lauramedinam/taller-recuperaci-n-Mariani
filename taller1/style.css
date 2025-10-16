@@ -1,0 +1,26 @@
+* {
+            margin: 0;
+            padding: 0;
+        }
+.header {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    background-color: aqua;
+    padding: 1px 20px;
+}
+.logo {
+    align-items: center;
+    width: 40px;
+}
+.div01 {
+    flex: auto;
+}
+.perfil{
+    width: 40px;
+    padding: 10px;
+}
+.texto {
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 400;
+}

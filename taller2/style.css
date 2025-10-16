@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ body {
+    margin: 10px;
+    display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+.container {
+    margin: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 5px;
+}
+.tarjeta01 {
+    margin: 10px;
+    background-color: aquamarine;
+    border-radius: 20px;
+    padding: 30px;
+    width: 100%;
+    max-width: 350px;
+    box-shadow: 6px 20px 1px rgb(72, 69, 69);
+    border: 3px solid rgb(0, 0, 0);
+    display: flex;
+    flex-direction: column;
+}
+.imagen01{
+    text-align: center;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.contenido {
+    align-items: center;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.marca {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    color: #000000;
+    padding: 3px;
+}
+.precio {
+    color: #3498db;
+    padding: 3px;
+}
+.description {
+    color: #4a5353;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+       
